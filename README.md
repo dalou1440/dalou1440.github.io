@@ -2,24 +2,18 @@
 
 1440 Amsterdam 住户专属：二手闲置、拼车、拼单、快递、转租/短租。
 
-- **网址**：https://fengabing0207-oss.github.io/linli1440/
-- **发到群里的链接要带邀请码**：`https://fengabing0207-oss.github.io/linli1440/?k=你的邀请码`
+- **网址**：https://dalou1440.github.io/
+- **发到群里的链接要带邀请码**：`https://dalou1440.github.io/?k=你的邀请码`
   住户点这个链接直接进入，不用注册、不用输任何东西；没带邀请码的链接会让人手动输入一次。
 
 ## 目录
 
 - 根目录（`index.html`、`assets/`、`static/`）：打包好的网页，GitHub Pages 直接发布这里
-- `app/`：源代码（uni-app + Supabase），说明见 `app/README.md`
-- `app/supabase/schema.sql`：数据库结构，在 Supabase 的 SQL Editor 里运行
+- 源代码（uni-app + Supabase）和数据库结构 `schema.sql` 单独保存，不在这个仓库里
 
 ## 更新网站
 
-```bash
-cd app
-npm install        # 第一次
-sh deploy.sh       # 打包并复制到根目录
-cd .. && git add -A && git commit -m "更新" && git push
-```
+用源代码打包后，把新的 `index.html` 和 `assets/` 上传到仓库根目录覆盖即可。
 
 ## 管理
 
